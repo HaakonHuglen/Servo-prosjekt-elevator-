@@ -12,3 +12,4 @@ private:
   uint8_t _pin;
   int     _thresh;
 };
+  

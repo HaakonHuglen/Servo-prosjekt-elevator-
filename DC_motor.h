@@ -10,9 +10,8 @@ public:
   void stop();
 
   long  desired_position;
-  float control_signal;      // ikke nødvendig, men beholdt
-  int   motor_speed_max;     // 0..255
-  float pid_signal;          // "u"
+  int   motor_speed_max; // 0..255
+  float pid_signal;      // "u"
 
   float Kp, Ki, Kd;
 

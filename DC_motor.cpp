@@ -2,8 +2,9 @@
 
 DC_motor::DC_motor(uint8_t pin_enable, uint8_t pin_phase, uint8_t pin_decay)
 : _pin_enable(pin_enable), _pin_phase(pin_phase), _pin_decay(pin_decay),
-  desired_position(0), control_signal(0), motor_speed_max(255/2), pid_signal(0),
+  desired_position(0), motor_speed_max(255/2), pid_signal(0),
   Kp(0.5f), Ki(0.0f), Kd(0.005f), _e_prev(0), _e_int(0) {}
+
 
 void DC_motor::dc_motor_setup() {
   pinMode(_pin_enable, OUTPUT);
